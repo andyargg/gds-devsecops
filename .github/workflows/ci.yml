@@ -90,7 +90,7 @@ jobs:
       #    código nuevo no lo cumple, el step falla y el merge se bloquea.
       #    SONAR_TOKEN es un secret del repo (no queda visible en el código).
       - name: Análisis SonarCloud
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
